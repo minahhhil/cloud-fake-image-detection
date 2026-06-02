@@ -1,0 +1,6 @@
+flask>=2.0
+gunicorn
+numpy
+scikit-learn
+opencv-python
+joblib
